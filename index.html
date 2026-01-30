@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AniListo - アニメレビューサイト</title>
+    <title>ANIMEcom</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,7 +13,7 @@
         href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800&family=Noto+Sans+JP:wght@400;500;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="base.css">
-    <link rel="icon" href="favicon.png">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22 fill=%22%23dc3545%22><path d=%22M0 1a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H1a1 1 0 0 1-1-1V1zm4 0v6h8V1H4zm8 8H4v6h8V9zM1 1v2h2V1H1zm2 3H1v2h2V4zM1 7v2h2V7H1zm2 3H1v2h2v-2zm-2 3v2h2v-2H1zM15 1h-2v2h2V1zm-2 3v2h2V4h-2zm2 3h-2v2h2V7zm-2 3v2h2v-2h-2zm2 3h-2v2h2v-2z%22/></svg>">
     <style>
         .anime-card img {
             width: 100%;
@@ -24,6 +24,7 @@
 
         .ranking-card {
             transition: transform 0.2s ease;
+            background-color: #2a2a2a
         }
 
         .ranking-card img {
@@ -50,6 +51,14 @@
                 object-position: 50% 40%;
             }
         }
+
+        .anime-card {
+            background-color: #2a2a2a;
+        }
+
+        .card-body {
+            background-color: #2a2a2a;
+        }
     </style>
 </head>
 
@@ -58,14 +67,14 @@
     <nav class="navbar navbar-expand-lg navbar-dark">
         <div class="container">
             <a class="navbar-brand fw-bold" href="#">
-                <i class="bi bi-film"></i> AniListo
+                <i class="bi bi-film text-danger"></i> ANIMEcom
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
+                    <li class="nav-item text-">
                         <a class="nav-link active" href="#">ホーム</a>
                     </li>
                     <li class="nav-item">
@@ -112,21 +121,21 @@
         <!-- 今期の注目作品 -->
         <section class="mb-5">
             <div class="d-flex justify-content-between align-items-center mb-4">
-                <h2 class="fw-bold">
+                <h2 class="fw-bold text-white">
                     <i class="bi bi-star-fill text-warning"></i> 今期の注目作品
                 </h2>
-                <a href="#" class="btn btn-outline-dark">すべて見る <i class="bi bi-arrow-right"></i></a>
+                <a href="#" class="btn btn-outline-dark text-white">すべて見る <i class="bi bi-arrow-right"></i></a>
             </div>
 
             <div class="row g-4">
                 <div class="col-md-4">
                     <div class="card anime-card position-relative">
-                        <img src="images/異世界の勇者 ～運命の旅路～.webp" class="card-img-top img-fluid" alt="異世界の勇者">
+                        <img src="images/スクリーンショット 2026-01-27 122821.png" class="card-img-top img-fluid" alt="ひゃくえむ">
                         <div class="card-body">
-                            <span class="badge bg-primary mb-2">ファンタジー</span>
-                            <span class="badge bg-success mb-2">放送中</span>
-                            <h5 class="card-title fw-bold card-title-nowrap">異世界の勇者 ～運命の旅路～</h5>
-                            <p class="card-text text-muted text-clamp-3">異世界に勇者として召喚された高校生・佐藤翔太が、仲間との絆を力に魔王軍や陰謀へ挑む。成長と感動が交錯する、胸躍る王道ファンタジー冒険譚。</p>
+                            <span class="badge bg-primary mb-2">スポーツ</span>
+                            <span class="badge bg-success mb-2">心に響く</span>
+                            <h5 class="card-title fw-bold card-title-nowrap text-white">ひゃくえむ。</h5>
+                            <p class="card-text text-white text-clamp-3 text-white">同じクラスの転校生に、早く走る方法を教え始めた天才スプリンター。闘志はあるが粗削りなそのクラスメートが、いずれ自らの地位を脅かすライバルになるとは夢にも思わずにいた。</p>
                             <a href="anime-detail.html" class="stretched-link"></a>
                             <div class="d-flex flex-column flex-sm-row flex-md-column flex-lg-row justify-content-between align-items-start align-items-sm-center align-items-md-start align-items-lg-center">
                                 <div class="rating-stars mb-2 mb-sm-0 mb-md-2 mb-lg-0">
@@ -135,9 +144,9 @@
                                     <i class="bi bi-star-fill"></i>
                                     <i class="bi bi-star-fill"></i>
                                     <i class="bi bi-star-half"></i>
-                                    <span class="text-dark ms-1">4.5</span>
+                                    <span class="text-white ms-1">4.9</span>
                                 </div>
-                                <small class="text-muted">1,234件のレビュー</small>
+                                <small class="text-white">100,000,000件のレビュー</small>
                             </div>
                         </div>
                     </div>
@@ -145,12 +154,12 @@
 
                 <div class="col-md-4">
                     <div class="card anime-card">
-                        <img src="images/桜色の約束.webp" class="card-img-top" alt="青春ストーリー">
+                        <img src="images/スクリーンショット 2026-01-27 134427.png" class="card-img-top" alt="青春ストーリー">
                         <div class="card-body">
-                            <span class="badge bg-danger mb-2">恋愛</span>
-                            <span class="badge bg-success mb-2">放送中</span>
-                            <h5 class="card-title fw-bold card-title-nowrap">桜色の約束</h5>
-                            <p class="card-text text-muted text-clamp-3">高校最後の春、幼馴染との大切な“約束”を胸に揺れる想いと向き合う主人公。夢と現実の狭間で迷いながらも、確かな絆が未来を照らす感動の青春ラブストーリー。</p>
+                            <span class="badge bg-danger mb-2">コメディ</span>
+                            <span class="badge bg-success mb-2">エキサイティング</span>
+                            <h5 class="card-title fw-bold card-title-nowrap text-white">SPY FAMILY</h5>
+                            <p class="card-text text-white text-clamp-3 text-white">目を覚ますと、空爆で街は荒れ果てた戦場と化していた。そのまま家族と離れ離れになった****は、青年になり軍に入隊。戦場に立つ日々だったが、ある夜オスタニア兵のフランキーと出会う。</p>
                             <div class="d-flex flex-column flex-sm-row flex-md-column flex-lg-row justify-content-between align-items-start align-items-sm-center align-items-md-start align-items-lg-center">
                                 <div class="rating-stars mb-2 mb-sm-0 mb-md-2 mb-lg-0">
                                     <i class="bi bi-star-fill"></i>
@@ -158,9 +167,9 @@
                                     <i class="bi bi-star-fill"></i>
                                     <i class="bi bi-star-fill"></i>
                                     <i class="bi bi-star-half"></i>
-                                    <span class="text-dark ms-1">4.8</span>
+                                    <span class="text-white ms-1">4.6</span>
                                 </div>
-                                <small class="text-muted">2,156件のレビュー</small>
+                                <small class="text-white">538件のレビュー</small>
                             </div>
                         </div>
                     </div>
@@ -168,12 +177,12 @@
 
                 <div class="col-md-4">
                     <div class="card anime-card">
-                        <img src="images/量子戦士クロノス.webp" class="card-img-top" alt="SFアクション">
+                        <img src="images/スクリーンショット 2026-01-27 121739.png" class="card-img-top" alt="SFアクション">
                         <div class="card-body">
-                            <span class="badge bg-info mb-2">SF</span>
-                            <span class="badge bg-success mb-2">放送中</span>
-                            <h5 class="card-title fw-bold card-title-nowrap">量子戦士クロノス</h5>
-                            <p class="card-text text-muted text-clamp-3">時空のゆがみに巻き込まれた少年が“量子戦士”として覚醒。過去と未来を駆け巡り、崩壊する世界を救うため仲間と共に戦い抜く、スケール壮大なSFアクション。</p>
+                            <span class="badge bg-info mb-2">飯テロ</span>
+                            <span class="badge bg-success mb-2">ラノベ</span>
+                            <h5 class="card-title fw-bold card-title-nowrap text-white">とんでもスキルで異世界放浪飯</h5>
+                            <p class="card-text text-white text-clamp-3 text-white">たまには焼くだけの料理がしたいと、バーベキューグリルを作ってくれる鍛冶屋を探すムコーダ。だが、武器づくりに誇りを持つドワーフの主人たちはなかなか話を聞いてくれない。</p>
                             <div class="d-flex flex-column flex-sm-row flex-md-column flex-lg-row justify-content-between align-items-start align-items-sm-center align-items-md-start align-items-lg-center">
                                 <div class="rating-stars mb-2 mb-sm-0 mb-md-2 mb-lg-0">
                                     <i class="bi bi-star-fill"></i>
@@ -181,9 +190,9 @@
                                     <i class="bi bi-star-fill"></i>
                                     <i class="bi bi-star-fill"></i>
                                     <i class="bi bi-star"></i>
-                                    <span class="text-dark ms-1">4.2</span>
+                                    <span class="text-white ms-1">4.7</span>
                                 </div>
-                                <small class="text-muted">987件のレビュー</small>
+                                <small class="text-white">2,200件のレビュー</small>
                             </div>
                         </div>
                     </div>
@@ -196,24 +205,24 @@
             <div class="container">
                 <!-- タブナビゲーション -->
                 <div class="d-flex justify-content-between align-items-center mb-4">
-                    <h2 class="fw-bold">
+                    <h2 class="fw-bold text-white">
                         <i class="bi bi-trophy-fill text-warning"></i> 人気ランキング
                     </h2>
                     <ul class="nav nav-pills" id="rankingTabTop" role="tablist">
                         <li class="nav-item" role="presentation">
-                            <button class="nav-link active" id="weeklyTabTop" data-bs-toggle="pill"
+                            <button class="nav-link active text-white" id="weeklyTabTop" data-bs-toggle="pill"
                                 data-bs-target="#weeklyTop" type="button" role="tab">
                                 週間
                             </button>
                         </li>
                         <li class="nav-item" role="presentation">
-                            <button class="nav-link" id="monthlyTabTop" data-bs-toggle="pill"
+                            <button class="nav-link text-white" id="monthlyTabTop" data-bs-toggle="pill"
                                 data-bs-target="#monthlyTop" type="button" role="tab">
                                 月間
                             </button>
                         </li>
                         <li class="nav-item" role="presentation">
-                            <button class="nav-link" id="seasonalTabTop" data-bs-toggle="pill"
+                            <button class="nav-link text-white" id="seasonalTabTop" data-bs-toggle="pill"
                                 data-bs-target="#seasonalTop" type="button" role="tab">
                                 年間
                             </button>
@@ -234,21 +243,21 @@
                                                 <div class="ranking-number">1</div>
                                             </div>
                                             <div class="col-3">
-                                                <img src="images/最強魔法使いの転生.webp" class="img-fluid rounded" alt="1位">
+                                                <img src="images/スクリーンショット 2026-01-27 123359.png" class="img-fluid rounded" alt="1位">
                                             </div>
                                             <div class="col-7">
-                                                <span class="badge bg-warning text-dark mb-2">1位</span>
-                                                <h5 class="fw-bold mb-2 card-title-nowrap">最強魔法使いの転生</h5>
-                                                <p class="text-muted small mb-2 text-clamp-2">史上最強の魔法使いが未来へ転生。失われた魔法文明を前に、新たな仲間と共に世界の謎と陰謀へ挑む、爽快で壮大な転生ファンタジーアクション。</p>
+                                                <span class="badge bg-warning text-white mb-2">1位</span>
+                                                <h5 class="fw-bold mb-2 card-title-nowrap text-white">ひゃくえむ。</h5>
+                                                <p class="text-white small mb-2 text-clamp-2">同じクラスの転校生に、早く走る方法を教え始めた天才スプリンター。闘志はあるが粗削りなそのクラスメートが、いずれ自らの地位を脅かすライバルになるとは夢にも思わずにいた。</p>
                                                 <div class="rating-stars small">
                                                     <i class="bi bi-star-fill"></i>
                                                     <i class="bi bi-star-fill"></i>
                                                     <i class="bi bi-star-fill"></i>
                                                     <i class="bi bi-star-fill"></i>
                                                     <i class="bi bi-star-half"></i>
-                                                    <span class="text-dark">4.9</span>
+                                                    <span class="text-white">4.9</span>
                                                 </div>
-                                                <small class="text-muted">3,456件のレビュー</small>
+                                                <small class="text-white">100,000,000件のレビュー</small>
                                             </div>
                                         </div>
                                     </div>
@@ -263,21 +272,21 @@
                                                 <div class="ranking-number">2</div>
                                             </div>
                                             <div class="col-3">
-                                                <img src="images/竜騎士の伝説.webp" class="img-fluid rounded" alt="2位">
+                                                <img src="images/スクリーンショット 2026-01-27 121831.png" class="img-fluid rounded" alt="2位">
                                             </div>
                                             <div class="col-7">
                                                 <span class="badge bg-secondary mb-2">2位</span>
-                                                <h5 class="fw-bold mb-2 card-title-nowrap">竜騎士の伝説</h5>
-                                                <p class="text-muted small mb-2 text-clamp-2">竜と契約した若き騎士が、仲間と共に迫りくる脅威と古代の謎に立ち向かう。絆と勇気が導く、壮大な冒険と伝説が紡がれるファンタジー物語。</p>
+                                                <h5 class="fw-bold mb-2 card-title-nowrap text-white">野原ひろし 昼メシの流儀</h5>
+                                                <p class="text-white small mb-2 text-clamp-2">野原ひろし(35)の束の間の息抜き=昼飯を、限られたお小遣いと時間の中でこだわりにこだわる姿を描く。どんな「昼メシ」が登場するのか、はたまた「流儀」とは...</p>
                                                 <div class="rating-stars small">
                                                     <i class="bi bi-star-fill"></i>
                                                     <i class="bi bi-star-fill"></i>
                                                     <i class="bi bi-star-fill"></i>
                                                     <i class="bi bi-star-fill"></i>
                                                     <i class="bi bi-star-half"></i>
-                                                    <span class="text-dark">4.7</span>
+                                                    <span class="text-white">4.7</span>
                                                 </div>
-                                                <small class="text-muted">2,890件のレビュー</small>
+                                                <small class="text-white">800,000件のレビュー</small>
                                             </div>
                                         </div>
                                     </div>
@@ -292,21 +301,21 @@
                                                 <div class="ranking-number">3</div>
                                             </div>
                                             <div class="col-3">
-                                                <img src="images/魔法学園の日常.webp" class="img-fluid rounded" alt="3位">
+                                                <img src="images/スクリーンショット 2026-01-27 121541.png" class="img-fluid rounded" alt="3位">
                                             </div>
                                             <div class="col-7">
                                                 <span class="badge bg-secondary mb-2">3位</span>
-                                                <h5 class="fw-bold mb-2 card-title-nowrap">魔法学園の日常</h5>
-                                                <p class="text-muted small mb-2 text-clamp-2">魔法学園に通う個性豊かな生徒たちが、授業や試験、友情や恋に揺れながら日々成長していく。笑いとときめきがあふれる、魔法世界の青春ファンタジー。</p>
+                                                <h5 class="fw-bold mb-2 card-title-nowrap text-white">SPY FAMILY</h5>
+                                                <p class="text-white small mb-2 text-clamp-2">目を覚ますと、空爆で街は荒れ果てた戦場と化していた。そのまま家族と離れ離れになった****は、青年になり軍に入隊。戦場に立つ日々だったが、ある夜オスタニア兵のフランキーと出会う。</p>
                                                 <div class="rating-stars small">
                                                     <i class="bi bi-star-fill"></i>
                                                     <i class="bi bi-star-fill"></i>
                                                     <i class="bi bi-star-fill"></i>
                                                     <i class="bi bi-star-fill"></i>
                                                     <i class="bi bi-star-half"></i>
-                                                    <span class="text-dark">4.6</span>
+                                                    <span class="text-white">4.6</span>
                                                 </div>
-                                                <small class="text-muted">2,345件のレビュー</small>
+                                                <small class="text-white">538件のレビュー</small>
                                             </div>
                                         </div>
                                     </div>
@@ -321,21 +330,21 @@
                                                 <div class="ranking-number">4</div>
                                             </div>
                                             <div class="col-3">
-                                                <img src="images/近未来探偵ネオ.webp" class="img-fluid rounded" alt="4位">
+                                                <img src="images/スクリーンショット 2026-01-27 122306.png" class="img-fluid rounded" alt="4位">
                                             </div>
                                             <div class="col-7">
                                                 <span class="badge bg-secondary mb-2">4位</span>
-                                                <h5 class="fw-bold mb-2 card-title-nowrap">未来探偵ネオ</h5>
-                                                <p class="text-muted small mb-2 text-clamp-2">近未来都市を舞台に、若き探偵ネオが最新テクノロジーと鋭い推理力で複雑な事件に挑む。陰謀が渦巻く世界で真実を追い続ける、スタイリッシュなSFミステリーアクション。</p>
+                                                <h5 class="fw-bold mb-2 card-title-nowrap text-white">葬送のフリーレン</h5>
+                                                <p class="text-white small mb-2 text-clamp-2">勇者たちとともに、魔王を倒した魔法使いであるフリーレン。その50年後、千年以上生きるエルフである彼女は、旧友の葬儀で人間について何も知らなかったことを痛感し、"人を知るため"の旅に出る。</p>
                                                 <div class="rating-stars small">
                                                     <i class="bi bi-star-fill"></i>
                                                     <i class="bi bi-star-fill"></i>
                                                     <i class="bi bi-star-fill"></i>
                                                     <i class="bi bi-star-fill"></i>
                                                     <i class="bi bi-star"></i>
-                                                    <span class="text-dark">4.4</span>
+                                                    <span class="text-white">4.7</span>
                                                 </div>
-                                                <small class="text-muted">1,987件のレビュー</small>
+                                                <small class="text-white">4,900件のレビュー</small>
                                             </div>
                                         </div>
                                     </div>
@@ -347,14 +356,14 @@
                     <div class="tab-pane fade" id="monthlyTop" role="tabpanel">
                         <div class="text-center py-5">
                             <h4>月間ランキングの内容がここに表示されます</h4>
-                            <p class="text-muted">（週間ランキングと同様の構造）</p>
+                            <p class="text-white">（週間ランキングと同様の構造）</p>
                         </div>
                     </div>
 
                     <div class="tab-pane fade" id="seasonalTop" role="tabpanel">
                         <div class="text-center py-5">
                             <h4>今期ランキングの内容がここに表示されます</h4>
-                            <p class="text-muted">（週間ランキングと同様の構造）</p>
+                            <p class="text-white">（週間ランキングと同様の構造）</p>
                         </div>
                     </div>
                 </div>
@@ -363,7 +372,7 @@
 
         <!-- ジャンル別クイックアクセス -->
         <section class="mb-5">
-            <h2 class="fw-bold mb-4">
+            <h2 class="fw-bold mb-4 text-white">
                 <i class="bi bi-grid-3x3-gap-fill"></i> ジャンルから探す
             </h2>
             <div class="row g-3">
@@ -372,8 +381,8 @@
                         <div class="card text-center h-100 border-primary">
                             <div class="card-body">
                                 <i class="bi bi-magic display-4 text-primary"></i>
-                                <h5 class="mt-3">ファンタジー</h5>
-                                <small class="text-muted">1,234作品</small>
+                                <h5 class="mt-3 text-white">ファンタジー</h5>
+                                <small class="text-white">1,234作品</small>
                             </div>
                         </div>
                     </a>
@@ -383,8 +392,8 @@
                         <div class="card text-center h-100 border-danger">
                             <div class="card-body">
                                 <i class="bi bi-heart-fill display-4 text-danger"></i>
-                                <h5 class="mt-3">恋愛</h5>
-                                <small class="text-muted">890作品</small>
+                                <h5 class="mt-3 text-white">恋愛</h5>
+                                <small class="text-white">890作品</small>
                             </div>
                         </div>
                     </a>
@@ -394,8 +403,8 @@
                         <div class="card text-center h-100 border-warning">
                             <div class="card-body">
                                 <i class="bi bi-lightning-fill display-4 text-warning"></i>
-                                <h5 class="mt-3">アクション</h5>
-                                <small class="text-muted">1,567作品</small>
+                                <h5 class="mt-3 text-white">アクション</h5>
+                                <small class="text-white">1,567作品</small>
                             </div>
                         </div>
                     </a>
@@ -405,8 +414,8 @@
                         <div class="card text-center h-100 border-info">
                             <div class="card-body">
                                 <i class="bi bi-rocket-takeoff display-4 text-info"></i>
-                                <h5 class="mt-3">SF</h5>
-                                <small class="text-muted">678作品</small>
+                                <h5 class="mt-3 text-white">SF</h5>
+                                <small class="text-white">678作品</small>
                             </div>
                         </div>
                     </a>
@@ -420,23 +429,23 @@
         <div class="container">
             <div class="row">
                 <div class="col-md-4 mb-3">
-                    <h5 class="fw-bold mb-3"><i class="bi bi-film"></i> AniListo</h5>
-                    <p class="text-light">あなたの好きなアニメを見つけて、共有しよう。</p>
+                    <h5 class="fw-bold mb-3"><i class="bi bi-film"></i> ANIMEcom</h5>
+                    <p class="text-secondary">あなたの好きなアニメを見つけて、共有しよう。</p>
                 </div>
                 <div class="col-md-2 mb-3">
                     <h6 class="fw-bold mb-3">サイト情報</h6>
                     <ul class="list-unstyled">
-                        <li><a href="#" class="text-light text-decoration-none">About</a></li>
-                        <li><a href="#" class="text-light text-decoration-none">利用規約</a></li>
-                        <li><a href="#" class="text-light text-decoration-none">プライバシー</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none">About</a></li>
+                        <li><a href="policy.html" class="text-danger text-decoration-none">利用規約</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none">プライバシー</a></li>
                     </ul>
                 </div>
                 <div class="col-md-2 mb-3">
                     <h6 class="fw-bold mb-3">サポート</h6>
                     <ul class="list-unstyled">
-                        <li><a href="#" class="text-light text-decoration-none">ヘルプ</a></li>
-                        <li><a href="#" class="text-light text-decoration-none">お問い合わせ</a></li>
-                        <li><a href="#" class="text-light text-decoration-none">FAQ</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none">ヘルプ</a></li>
+                        <li><a href="contact.html" class="text-danger text-decoration-none">お問い合わせ</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none">FAQ</a></li>
                     </ul>
                 </div>
                 <div class="col-md-4 mb-3">

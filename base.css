@@ -1,20 +1,27 @@
 :root {
-  --primary-color: #212529;
+  --primary-color: #000000;
   --viewing-color: var(--bs-primary);
   --completed-color: var(--bs-success);
   --planned-color: var(--bs-warning);
   --paused-color: var(--bs-danger);
 }
 
+body {
+  background: linear-gradient(180deg, #141414 100%);
+  font-family: "Noto Sans JP", sans-serif;
+  min-height: 100vh;
+  color: white;
+}
+
 .navbar {
-  background-color: #1c2432;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background-color: #141414;
+  border-bottom: 1px solid rgba(182, 122, 0, 0.08);
 }
 
 .hero-section,
 .page-heading {
-  background: linear-gradient(180deg, #1d2734 0%, #404a5d 100%);
-  color: #ffffff;
+  background: linear-gradient(180deg, #2a2a2a 30%);
+  color: #d6d6d6;
   padding: 80px 0;
   margin-bottom: 40px;
 }
@@ -31,7 +38,7 @@
 .nav-pills .nav-link:hover,
 .btn-outline-dark:hover {
   background-color: transparent;
-  color: #666;
+  color: #000000;
 }
 
 .nav-pills .nav-link.active,
@@ -45,6 +52,7 @@
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   height: 100%;
   cursor: pointer;
+  color: #2a2a2a;
 }
 
 .anime-card:hover {
@@ -53,11 +61,7 @@
 }
 
 .rating-stars {
-  color: #fbbf24;
-}
-
-body {
-  font-family: "Noto Sans JP", sans-serif;
+  color: #4e6ba4;
 }
 
 h1,
@@ -80,8 +84,8 @@ h6,
   display: none;
   z-index: 2000;
 
-  background-color: #6c757d; /* 中間グレー（Bootstrap secondary）*/
-  color: #fff; /* 白アイコンで高コントラスト */
+  background-color: #df8a0a; /* 中間グレー（Bootstrap secondary）*/
+  color: #000000; /* 白アイコンで高コントラスト */
 
   border: 1px solid rgba(0, 0, 0, 0.1);
   transition: background-color 0.2s, opacity 0.2s;
@@ -105,15 +109,15 @@ h6,
 }
 
 footer {
-  background-color: #1c2432;
-  color: white;
+  background-color: #141414;
+  color: #808080;
   margin-top: 60px;
 }
 
 /* 通常時 */
 .pagination .page-link {
-  color: #212529;
-  border: 1px solid #dee2e6;
+  color: #292929;
+  border: 1px solid #f5f5f5;
 }
 
 /* ホバー時 */
